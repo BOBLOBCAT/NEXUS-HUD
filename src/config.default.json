@@ -1,0 +1,44 @@
+{
+  "mode": "corner",
+  "theme": "prism",
+  "scale": 1.0,
+  "orbOpacity": 0.84,
+  "dim": 0.12,
+  "animationMs": 280,
+  "hotkey": true,
+  "categories": [
+    {"name":"IA", "icon":"ai", "color":"#55DDF8", "apps":[
+      {"name":"LM Studio", "kind":"start", "target":"LM Studio", "fallback":"https://lmstudio.ai/"},
+      {"name":"ChatGPT", "kind":"start", "target":"ChatGPT", "fallback":"https://chatgpt.com/"},
+      {"name":"n8n", "kind":"url", "target":"http://127.0.0.1:5678"},
+      {"name":"SearXNG", "kind":"url", "target":"http://127.0.0.1:8888"},
+      {"name":"Proyectos IA", "kind":"path", "target":"C:\\IA\\Proyectos"}]},
+    {"name":"DEV", "icon":"code", "color":"#A38AFF", "apps":[
+      {"name":"VS Code", "kind":"start", "target":"Visual Studio Code"},
+      {"name":"Terminal", "kind":"start", "target":"Terminal", "fallback":"powershell.exe"},
+      {"name":"Docker", "kind":"start", "target":"Docker Desktop"},
+      {"name":"GitHub", "kind":"url", "target":"https://github.com/"},
+      {"name":"pgAdmin", "kind":"url", "target":"http://127.0.0.1:59080"}]},
+    {"name":"GAMING", "icon":"game", "color":"#FA67C5", "apps":[
+      {"name":"Steam", "kind":"start", "target":"Steam", "fallback":"steam://open/main"},
+      {"name":"Epic Games", "kind":"start", "target":"Epic Games Launcher"},
+      {"name":"Roblox", "kind":"start", "target":"Roblox", "fallback":"https://www.roblox.com/"},
+      {"name":"Medal", "kind":"start", "target":"Medal"}]},
+    {"name":"SOCIAL", "icon":"chat", "color":"#6F9CFF", "apps":[
+      {"name":"Discord", "kind":"start", "target":"Discord", "fallback":"https://discord.com/app"},
+      {"name":"WhatsApp", "kind":"start", "target":"WhatsApp", "fallback":"https://web.whatsapp.com/"},
+      {"name":"Instagram", "kind":"url", "target":"https://www.instagram.com/"},
+      {"name":"Gmail", "kind":"url", "target":"https://mail.google.com/"}]},
+    {"name":"MEDIA", "icon":"music", "color":"#5CE8B3", "apps":[
+      {"name":"Spotify", "kind":"start", "target":"Spotify", "fallback":"https://open.spotify.com/"},
+      {"name":"YouTube", "kind":"url", "target":"https://www.youtube.com/"},
+      {"name":"OBS", "kind":"start", "target":"OBS Studio"},
+      {"name":"VLC", "kind":"start", "target":"VLC media player"}]},
+    {"name":"SISTEMA", "icon":"system", "color":"#FFC478", "apps":[
+      {"name":"MSI Center", "kind":"start", "target":"MSI Center"},
+      {"name":"Ajustes", "kind":"url", "target":"ms-settings:"},
+      {"name":"Explorador", "kind":"exe", "target":"explorer.exe"},
+      {"name":"Tareas", "kind":"exe", "target":"taskmgr.exe"},
+      {"name":"Descargas", "kind":"path", "target":"%USERPROFILE%\\Downloads"}]}
+  ]
+}
